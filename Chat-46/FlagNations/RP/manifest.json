@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FlagNations — Ресурсы",
+    "description": "Текстуры и модели флагов FlagNations.",
+    "uuid": "5edf4332-8127-4081-aee1-b8af8ff30284",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b7f2996f-7ab8-4443-9ac1-41b9edbbc517",
+      "version": [1, 0, 0]
+    }
+  ]
+}

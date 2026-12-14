@@ -1,0 +1,24 @@
+{
+  "resource_pack_name": "flagnations",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "flagnations:flag_white": { "textures": "textures/blocks/flag_white" },
+    "flagnations:flag_orange": { "textures": "textures/blocks/flag_orange" },
+    "flagnations:flag_magenta": { "textures": "textures/blocks/flag_magenta" },
+    "flagnations:flag_light_blue": { "textures": "textures/blocks/flag_light_blue" },
+    "flagnations:flag_yellow": { "textures": "textures/blocks/flag_yellow" },
+    "flagnations:flag_lime": { "textures": "textures/blocks/flag_lime" },
+    "flagnations:flag_pink": { "textures": "textures/blocks/flag_pink" },
+    "flagnations:flag_gray": { "textures": "textures/blocks/flag_gray" },
+    "flagnations:flag_light_gray": { "textures": "textures/blocks/flag_light_gray" },
+    "flagnations:flag_cyan": { "textures": "textures/blocks/flag_cyan" },
+    "flagnations:flag_purple": { "textures": "textures/blocks/flag_purple" },
+    "flagnations:flag_blue": { "textures": "textures/blocks/flag_blue" },
+    "flagnations:flag_brown": { "textures": "textures/blocks/flag_brown" },
+    "flagnations:flag_green": { "textures": "textures/blocks/flag_green" },
+    "flagnations:flag_red": { "textures": "textures/blocks/flag_red" },
+    "flagnations:flag_black": { "textures": "textures/blocks/flag_black" }
+  }
+}

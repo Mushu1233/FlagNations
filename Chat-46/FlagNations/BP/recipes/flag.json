@@ -1,0 +1,22 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "flagnations:flag_recipe"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      " W ",
+      " W ",
+      " S "
+    ],
+    "key": {
+      "W": { "item": "minecraft:white_wool" },
+      "S": { "item": "minecraft:stick" }
+    },
+    "result": {
+      "item": "flagnations:flag",
+      "count": 1
+    }
+  }
+}

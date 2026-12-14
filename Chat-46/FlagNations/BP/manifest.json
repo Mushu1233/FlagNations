@@ -1,0 +1,38 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FlagNations — Флаги и Страны",
+    "description": "Флаги, которые можно поднимать, спускать и красить. Основание страны из деревни жителей и выборы президента.",
+    "uuid": "52803e2f-6af6-4548-9778-194a73d73b02",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "19211e81-1ec3-480a-aaf3-213a0505d6d4",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "c6321830-c1b1-46b7-92bf-a1c2b9a98ac2",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "5edf4332-8127-4081-aee1-b8af8ff30284",
+      "version": [1, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "flagnations:flag",
+      "menu_category": {
+        "category": "items"
+      },
+      "states": {
+        "flagnations:raised": [0, 1, 2, 3],
+        "flagnations:color": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.flagnations_flag_raised_0",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "flagnations:flag_white",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [-2, 0, -2],
+        "size": [4, 16, 4]
+      },
+      "minecraft:selection_box": {
+        "origin": [-3, 0, -3],
+        "size": [6, 16, 6]
+      },
+      "minecraft:destructible_by_mining": {
+        "base_time_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 5
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#C9C9C9"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('flagnations:raised') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.flagnations_flag_raised_0"
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:raised') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.flagnations_flag_raised_1"
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:raised') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.flagnations_flag_raised_2"
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:raised') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.flagnations_flag_raised_3"
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_white", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_orange", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_magenta", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_light_blue", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_yellow", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 5",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_lime", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 6",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_pink", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 7",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_gray", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 8",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_light_gray", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 9",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_cyan", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 10",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_purple", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 11",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_blue", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 12",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_brown", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 13",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_green", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 14",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_red", "render_method": "alpha_test" }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('flagnations:color') == 15",
+        "components": {
+          "minecraft:material_instances": {
+            "*": { "texture": "flagnations:flag_black", "render_method": "alpha_test" }
+          }
+        }
+      }
+    ]
+  }
+}
